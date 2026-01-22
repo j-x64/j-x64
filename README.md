@@ -1,6 +1,6 @@
 # Hi 👋
 
-I'm **Joseph**, and I live in Argentina.
+I'm **Joseph**.
 
 I like building things and learning along the way.  
 Most of what you’ll find here are personal experiments and small things I’m trying to understand better.
