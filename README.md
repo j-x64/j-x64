@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi 👋
 
-<!--
-**j-x64/j-x64** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Joseph**, and I live in Argentina.
 
-Here are some ideas to get you started:
+I like building things and learning along the way.  
+Most of what you’ll find here are personal experiments and small things I’m trying to understand better.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About
+
+- Interested in web and software
+- Currently learning and working with Python
+- Still learning, always improving
+- I build things mostly out of curiosity
+
+---
+
+## Tools I use
+
+- **Languages:** Python
+- **Other:** Git, GitHub
+  
+---
+
+## Notes
+
+- This repository is a starting point
+- Projects may be small, unfinished, or messy
+- I’m focusing on learning and improving step by step
+
+That’s part of the process.
+
+---
+
+## Contact
+
+- GitHub: you’re already here
