@@ -1,6 +1,6 @@
 # Hi 👋
 
-I'm **Joseph**.
+I'm **Jo**.
 
 I like building things and learning along the way.  
 Most of what you’ll find here are personal experiments and small things I’m trying to understand better.
